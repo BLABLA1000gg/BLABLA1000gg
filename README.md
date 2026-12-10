@@ -34,16 +34,15 @@
 
 </div>
 
-## Recruiter Snapshot
+## Snapshot
 
-Full-stack and systems developer based in Germany, open to remote work. I build practical software across the stack: Linux driver and networking investigations, Python automation, AI-assisted pipelines, web utilities, dashboards, and developer tooling.
+Full-stack and systems developer based in Germany, open to remote work. 
 
-> LinkedIn headline: Full-stack & systems developer | Linux networking | Python automation | Web tooling | Open source contributor
 
 | What I bring | Proof points |
 |---|---|
 | Systems depth | Linux 6.x driver development, 802.11 internals, `iwlwifi`, `cfg80211`, `mac80211`, `nl80211` |
-| Product mindset | Tools that solve real problems: monitoring, diagnostics, utilities, automation, and ROI workflows |
+| Product | monitoring, diagnostics, utilities, automation, and ROI workflows |
 | Automation focus | Python backends, REST APIs, scraping, AI vision checks, Telegram alerts, deployment workflows |
 | Open-source signal | Contributions and bug reports in `aircrack-ng` and the Linux kernel ecosystem |
 
@@ -71,7 +70,7 @@ Full-stack and systems developer based in Germany, open to remote work. I build 
 | **devutils** | Developer utility suite for Base64, JSON, YAML, Hash, Regex, JWT, timestamps, and more | HTML, CSS, JavaScript, tooling | [live](https://blabla1000gg.github.io/devutils) · [repo](https://github.com/BLABLA1000gg/devutils) |
 | **ax101-5ghz-ap** | Intel AX101 AP-mode patches and 5GHz investigation for Linux networking | C, Linux kernel, WiFi, Alpine Linux | [repo](https://github.com/BLABLA1000gg/ax101-5ghz-ap) |
 
-## Open Source Signal
+## Open Source 
 
 <p align="center">
   <a href="https://github.com/aircrack-ng/aircrack-ng/pull/2712">
@@ -101,7 +100,7 @@ Full-stack and systems developer based in Germany, open to remote work. I build 
 |---|---|
 | Languages | Python, JavaScript, C, Shell |
 | Backend | Flask, FastAPI, SQLite, REST APIs, web scraping |
-| AI / ML | LLM Vision, NVIDIA NIM, DeepSeek, prompt engineering |
+| AI / ML | LLM Vision, NVIDIA NIM, DeepSeek |
 | Frontend | HTML, CSS, Vanilla JS, responsive utility interfaces |
 | Kernel / Networking | Linux 6.x, `cfg80211`, `nl80211`, `netlink`, `mac80211`, `iw`, `hostapd` |
 | Operations | Docker, Railway, GitHub, Wireshark, aircrack-ng |
@@ -131,14 +130,7 @@ Full-stack and systems developer based in Germany, open to remote work. I build 
   <img alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=BLABLA1000gg&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" />
 </p>
 
-## How I Work
 
-```text
-Investigate deeply       Turn unclear problems into testable facts
-Build pragmatically      Ship tools that are useful before they are fancy
-Automate carefully       Remove repeated manual work with readable systems
-Document the path        Leave repos understandable for the next developer
-```
 
 <div align="center">
 
